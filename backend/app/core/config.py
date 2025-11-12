@@ -3,9 +3,9 @@ from pydantic_settings import BaseSettings
 class Settings(BaseSettings):
     # LLM Configuration
     openai_api_key: str
-    llm_model: str = "gpt-4-turbo-preview"
+    llm_model: str = "gpt-5-nano-2025-08-07"
     llm_temperature: float = 0.7
-    llm_max_tokens: int = 1000
+    llm_max_tokens: int = 200  # Limit to ~150 words max
     
     # Application
     environment: str = "development"
